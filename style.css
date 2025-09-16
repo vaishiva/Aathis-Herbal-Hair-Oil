@@ -1,0 +1,321 @@
+      body {
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        /* Navbar styling */
+        .navbar {
+            background-color: #80578C !important;
+        }
+        .navbar .nav-link, 
+        .navbar .navbar-brand {
+            color: white !important;
+        }
+
+ .slider-wrapper {
+      width: 100%;
+      height: 70vh;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .slider-container {
+      display: flex;
+      width: 500vw;
+      animation: slide 15s infinite;
+    }
+
+    .slide {
+      width: 100vw;
+      height: 100vh;
+      background-size: cover;
+      background-position: center;
+      flex-shrink: 0;
+    }
+/* Animation keyframes */
+@keyframes slideInLeft {
+  0% {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  0% {
+    transform: translateX(50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Apply animations */
+.text-container .col-6:first-child {
+  animation: slideInLeft 1s ease forwards;
+  opacity: 0;
+  animation-delay: 0.2s;
+}
+
+.text-container .col-6:last-child {
+  animation: slideInRight 1s ease forwards;
+  opacity: 0;
+  animation-delay: 0.5s;
+}
+
+/* Optional: style image for better display */
+.text-container img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+@keyframes slideUpFade {
+  0% {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Apply animation to the cards */
+.about-container .card {
+  animation: slideUpFade 1s ease forwards;
+  opacity: 0; /* Initial hidden state */
+}
+
+/* First card delay */
+.about-container .col-6:nth-child(1) .card {
+  animation-delay: 0.2s;
+}
+
+/* Second card delay */
+.about-container .col-6:nth-child(2) .card {
+  animation-delay: 1.0s;
+}
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      20% { transform: translateX(0); }
+      25% { transform: translateX(-100vw); }
+      40% { transform: translateX(-100vw); }
+      45% { transform: translateX(-200vw); }
+      60% { transform: translateX(-200vw); }
+      65% { transform: translateX(-300vw); }
+      80% { transform: translateX(-300vw); }
+      85% { transform: translateX(-400vw); }
+      100% { transform: translateX(-400vw); }
+    }
+
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            50% { transform: translateX(-100%); }
+            100% { transform: translateX(0); }
+        }
+          body {
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        /* Navbar styling */
+        .navbar {
+            background-color: #80578C !important;
+        }
+        .navbar .nav-link, 
+        .navbar .navbar-brand {
+            color: white !important;
+        }
+
+ .slider-wrapper {
+  width: 100%;
+  aspect-ratio: 16 / 9;   /* Keeps 16:9 proportion */
+  max-height: 90vh;       /* Prevents it from being too tall */
+  overflow: hidden;
+  position: relative;
+}
+
+    .slider-container {
+      display: flex;
+      width: 500vw;
+      animation: slide 15s infinite;
+    }
+
+    .slide {
+      width: 100vw;
+      height: 100vh;
+      background-size: cover;
+      background-position: center;
+      flex-shrink: 0;
+    }
+/* Animation keyframes */
+@keyframes slideInLeft {
+  0% {
+    transform: translateX(-50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes slideInRight {
+  0% {
+    transform: translateX(50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Apply animations */
+.text-container .col-6:first-child {
+  animation: slideInLeft 1s ease forwards;
+  opacity: 0;
+  animation-delay: 0.2s;
+}
+
+.text-container .col-6:last-child {
+  animation: slideInRight 1s ease forwards;
+  opacity: 0;
+  animation-delay: 0.5s;
+}
+
+/* Optional: style image for better display */
+.text-container img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+@keyframes slideUpFade {
+  0% {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Apply animation to the cards */
+.about-container .card {
+  animation: slideUpFade 1s ease forwards;
+  opacity: 0; /* Initial hidden state */
+}
+
+/* First card delay */
+.about-container .col-6:nth-child(1) .card {
+  animation-delay: 0.2s;
+}
+
+/* Second card delay */
+.about-container .col-6:nth-child(2) .card {
+  animation-delay: 1.0s;
+}
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      20% { transform: translateX(0); }
+      25% { transform: translateX(-100vw); }
+      40% { transform: translateX(-100vw); }
+      45% { transform: translateX(-200vw); }
+      60% { transform: translateX(-200vw); }
+      65% { transform: translateX(-300vw); }
+      80% { transform: translateX(-300vw); }
+      85% { transform: translateX(-400vw); }
+      100% { transform: translateX(-400vw); }
+    }
+
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            50% { transform: translateX(-100%); }
+            100% { transform: translateX(0); }
+        }
+/* ===== GENERAL IMAGE RESPONSIVENESS ===== */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== TABLET (≤992px) ===== */
+@media (max-width: 992px) {
+  /* Stack columns vertically for text and image sections */
+  .text-container .row,
+  .about-container .row {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .text-container .col-6,
+  .about-container .col-6 {
+    width: 100% !important;
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+
+  /* Card width adjustment */
+  .about-container .card {
+    width: 100% !important;
+    height: auto !important;
+  }
+}
+
+/* ===== MOBILE (≤768px) ===== */
+@media (max-width: 768px) {
+  /* Navbar brand size */
+  .navbar .navbar-brand {
+    font-size: 1.1rem;
+  }
+
+  /* Footer layout stacked */
+  footer .row {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  footer .col {
+    margin-bottom: 15px;
+  }
+
+  /* Reduce slider height */
+  .slider-wrapper {
+    height: 50vh;
+  }
+  .slide {
+    height: 50vh;
+  }
+}
+
+/* ===== SMALL MOBILE (≤576px) ===== */
+@media (max-width: 576px) {
+  /* Adjust search bar */
+  .navbar .form-control {
+    width: 120px;
+  }
+
+  /* Smaller text for headings */
+  h2, h3 {
+    font-size: 1.4rem;
+  }
+
+  p {
+    font-size: 0.9rem;
+  }
+
+  /* Slider even smaller */
+  .slider-wrapper {
+    height: 40vh;
+  }
+  .slide {
+    height: 40vh;
+  }
+}

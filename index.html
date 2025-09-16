@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aathis Product</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- AOS CSS (Animate on Scroll) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top shadow-sm" data-aos="fade-down">
+  <a class="navbar-brand" href="#">Aathis Company</a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+     <li class="nav-item">
+  <a class="nav-link active" href="Aathis_Herbal_Hair_Oil.pdf" >About Us</a>
+</li>
+
+<script>
+  function showAbout() {
+    alert("We are Aathis Herbal Oil, a natural handmade hair oil company established 5 years ago in Pudukkottai.Delivery in any location");
+  }
+</script>
+
+      <li class="nav-item location">
+  <a class="nav-link" href="javascript:void(0)" onclick="showLocation()">Store Location</a>
+</li>
+
+<script>
+  function showLocation() {
+    alert("Our store is located at: Pudukkottai, Tamil Nadu");
+  }
+  
+</script>
+
+      <li class="nav-item dropdown">
+       
+<li class="nav-item dropdown">
+  <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown">
+    Contact
+  </a>
+  <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+    <!-- Email Copy -->
+    <li>
+<a class="dropdown-item" href="javascript:void(0)" onclick="copyEmail()">
+  Email
+</a>
+
+<script>
+  function copyEmail() {
+    const email = "example@gmail.com"; // replace with your email
+    // Fallback method for all browsers
+    if (navigator.clipboard) {
+      navigator.clipboard.writeText(email).then(function () {
+        alert("Email copied: " + email);
+      }, function (err) {
+        alert("Failed to copy: " + err);
+      });
+    } else {
+      // Old method (execCommand)
+      const input = document.createElement("input");
+      input.value = email;
+      document.body.appendChild(input);
+      input.select();
+      document.execCommand("copy");
+      document.body.removeChild(input);
+      alert("Email copied (fallback): " + email);
+    }
+  }
+</script>
+
+
+    </li>
+    <li><hr class="dropdown-divider"></li>
+
+    <!-- Instagram -->
+    <li>
+      <a class="dropdown-item" href="https://www.instagram.com/aathisherbalhairoil?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank">
+        Instagram
+      </a>
+    </li>
+    <li><hr class="dropdown-divider"></li>
+
+    <!-- Phone Number Copy -->
+    <li>
+      <a class="dropdown-item" href="javascript:void(0)" onclick="copyPhone()">
+        Phone Number
+      </a>
+    </li>
+  </ul>
+</li>
+
+<!-- Copy Messages -->
+<span id="email-msg" style="font-size:12px; color:green; display:none;">Email copied!</span>
+<span id="phone-msg" style="font-size:12px; color:green; display:none;">Phone number copied!</span>
+
+<script>
+
+  function copyPhone() {
+    const phone = "9876543210"; // replace with your number
+    navigator.clipboard.writeText(phone).then(() => {
+      document.getElementById("phone-msg").style.display = "inline";
+      setTimeout(() => {
+        document.getElementById("phone-msg").style.display = "none";
+      }, 2000);
+    });
+  }
+</script>
+
+      </li>
+     
+      <li class="nav-item"><a class="nav-link" href="https://docs.google.com/forms/d/e/1FAIpQLSdDeTvTintytUscRu_2YvFVM9J7I6ci4uMRyi5h7gEtEQKGRg/viewform?usp=header">Order</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Moving Slider -->
+<div class="slider-wrapper" data-aos="zoom-in">
+  <div class="slider-container">
+
+   
+    <div class="slide" style="background-image: url('ChatGPT Image Aug 14, 2025, 10_04_06 PM.png');"></div>
+         <div class="slide" style="background-image: url('ChatGPT Image Aug 14, 2025, 09_55_33 PM.png');"></div>
+            <div class="slide" style="background-image: url('ChatGPT Image Aug 14, 2025, 10_04_06 PM.png');"></div>
+            <div class="slide" style="background-image: url('Flux_Dev_A_200_ml_plastic_Cylindrical_plastic_bottle_of_Aathis_1.jpg');"></div>
+         <div class="slide" style="background-image: url('ChatGPT Image Aug 14, 2025, 09_55_33 PM.png');"></div>
+  </div>
+</div>
+
+<!-- Benefits Section -->
+<div class="text-container">
+  <div class="container">
+    <div class="row my-5 align-items-center">
+      <div class="col-6" data-aos="fade-right">
+        <h2>Benefits</h2>
+        <p>Aathis Herbal Oil is a unique blend of time-tested natural ingredients,
+           carefully formulated to nourish your scalp, strengthen hair roots,
+           and restore natural shine. Enriched with the goodness of traditional herbs,
+           it’s your all-in-one solution for hair care.<strong>10K Plus customers and Delivery in any places.100% Pure Natural Product and Hand Made</strong></p>
+      </div>
+      <div class="col-6" data-aos="fade-left">
+        <img src="Benefits.jpg" alt="Benefits Image" class="img-fluid rounded shadow">
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- About Section -->
+<div class="about-container">
+  <div class="container">
+    <div class="row my-5">
+      <!-- Ingredients Card -->
+      <div class="col-6" data-aos="zoom-in-right">
+        <div class="card shadow" style="width: 40rem; height: 20rem; overflow-y: auto;">
+          <div class="card-body">
+            <h3 class="card-title">Aathis Herbal Oil Ingredients</h3>
+            <ul class="list-unstyled">
+              <li>🌿 Karunjeeragam (Black Cumin) – Boosts immunity & digestion</li>
+              <li>🥜 Badam (Almond) – Improves brain power & skin glow</li>
+              <li>🌸 Panner Rose – Natural skin toner, cooling</li>
+              <li>🌿 Aloe Vera – Hydrates skin & nourishes hair</li>
+              <li>🌼 Aavaram Poo & Ilai – Improves skin glow, balances body heat</li>
+              <li>🌸 Sembarathi Poo & Ilai (Hibiscus) – Strengthens hair roots, adds shine</li>
+              <li>🌿 Marudhani (Henna) – Natural dye, cooling effect</li>
+              <li>🌿 Karuveppilai (Curry Leaves) – Rich in iron, supports hair growth</li>
+              <li>🌿 Bringaraj – The king of herbs for thick, healthy hair</li>
+              <li>🌿 Poduthalai – Remedy for scalp infections</li>
+              <li>🌿 Avarai Ilai – Natural detoxifier & blood purifier</li>
+              <li>🌿 Javuri Kodi – Cooling for body heat</li>
+              <li>🌿 Murungai Ilai (Drumstick Leaves) – Rich in vitamins & minerals</li>
+              <li>🌿 Kottankarandi – Boosts immunity & strengthens bones</li>
+              <li>🌿 Vepalai (Neem Leaves) – Antibacterial, skin purifier</li>
+              <li>🌿 Vetiver (Vettiver) – Cooling fragrance, good for skin</li>
+              <li>🌿 Vendhayam (Fenugreek) – Supports digestion & hair health</li>
+              <li>🌿 Flax Seeds – Omega-3 rich, improves heart & hair</li>
+              <li>🌿 Rosemary – Stimulates hair growth & memory</li>
+              <li>🌿 Jadamangil – Strengthens joints & skin</li>
+              <li>🍋 Lemon – Vitamin C booster, natural cleanser</li>
+              <li>🧅 Small Onion – Improves immunity & lowers cholesterol</li>
+              <li>🍏 Gooseberry (Amla) – Strengthens hair & body with Vitamin C</li>
+              <li>🥥 Coconut Milk – Natural moisturizer for skin & hair</li>
+              <li>🌿 Poola Kelangu – Balances body heat, natural coolant</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second Card -->
+      <div class="col-6" data-aos="zoom-in-left">
+        <div class="card shadow" style="width: 40rem; height: 20rem;">
+          <div class="card-body">
+            <h3 class="card-title text-center">About Aathis Herbal Group</h3>
+            <p class="card-text">Aathis Herbal Group is a family-founded company deeply rooted in tradition, dedicated to harnessing the natural power of time-honoured herbs and botanicals. We believe wellness and beauty go hand in hand with nature, and every product we make is a reflection of that philosophy and <strong>10K Plus customers and Delivery in any places</strong></p>
+            <div class="text-center" style="position: relative;top: 10px;">
+            <a href="Aathis_Herbal_Hair_Oil.pdf" class="btn btn-primary ">About</a>
+            </div> 
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Order Section -->
+<div class="order-container py-5" style="background-color:#f9f9f9;">
+  <div class="container">
+    <h2 class="text-center mb-5" data-aos="fade-up">Order Our Products</h2>
+    <div class="row justify-content-center">
+
+      <!-- Card 1 -->
+      <div class="col-md-5 mb-4" data-aos="zoom-in-right">
+        <div class="card shadow h-100">
+          <img src="Gemini_Generated_Image_r4no8jr4no8jr4no.png" class="card-img-top" alt="Herbal Oil">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title text-center">Aathis Herbal Oil</h5>
+            <p class="card-text">A natural blend of 25+ herbs to strengthen hair roots, 
+              reduce dandruff, and restore natural shine and <strong>100% Pure Natural Product</strong></p>
+            <p class="fw-bold text-success text-center">Price: ₹175 / 100ml</p>
+            <div class="mt-auto text-center">
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSdDeTvTintytUscRu_2YvFVM9J7I6ci4uMRyi5h7gEtEQKGRg/viewform?usp=header" class="btn btn-primary">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-5 mb-4" data-aos="zoom-in-left">
+        <div class="card shadow h-100">
+          <img src="Gemini_Generated_Image_kpjb4akpjb4akpjb.png" class="card-img-top" alt="Herbal Shampoo">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title text-center">Aathis Herbal Shampoo</h5>
+            <p class="card-text">Gentle herbal shampoo enriched with hibiscus and aloe vera, 
+              perfect for smooth, shiny, and healthy hair and <strong>100% Hand made Product</strong></p></p>
+            <p class="fw-bold text-success text-center">Price: ₹350 / 200ml</p>
+            <div class="mt-auto text-center">
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSdDeTvTintytUscRu_2YvFVM9J7I6ci4uMRyi5h7gEtEQKGRg/viewform?usp=header" class="btn btn-primary">Order Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="py-5" style="background-color: rgb(217, 221, 225);" data-aos="fade-up">
+  <div class="container">
+    <div class="row">
+      <div class="col"></div>
+      <div class="col text-end">
+        <button class="btn btn-light">India</button>
+      </div>
+    </div>
+    <div class="row py-5">
+      <div class="col" data-aos="fade-right">
+        <h5>Available</h5>
+        <ul class="list-unstyled">
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdDeTvTintytUscRu_2YvFVM9J7I6ci4uMRyi5h7gEtEQKGRg/viewform?usp=header" class="text-decoration-none text-dark">Herbal Oil</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdDeTvTintytUscRu_2YvFVM9J7I6ci4uMRyi5h7gEtEQKGRg/viewform?usp=header" class="text-decoration-none text-dark">Herbal Oil 100ml</a></li>
+          <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSdDeTvTintytUscRu_2YvFVM9J7I6ci4uMRyi5h7gEtEQKGRg/viewform?usp=header" class="text-decoration-none text-dark">Herbal Oil 200ml</a></li>
+        </ul>
+      </div>
+      <div class="col" data-aos="fade-right" data-aos-delay="200">
+        <h5>About Us</h5>
+        <ul class="list-unstyled">
+          <li><a href="Aathis_Herbal_Hair_Oil.pdf" class="text-decoration-none text-dark">About Company</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Feedback</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Rates</a></li>
+        </ul>
+      </div>
+      <div class="col" data-aos="fade-right" data-aos-delay="400">
+        <h5>Social Links</h5>
+        <a href="https://www.instagram.com/aathisherbalhairoil?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="text-dark pe-2"><i class="fab fa-instagram"></i></a>
+        <a href="#" class="text-dark pe-2"><i class="fab fa-facebook"></i></a>
+     <!-- FontAwesome Icon -->
+<a href="javascript:void(0)" class="text-dark pe-2" onclick="copyEmail()">
+  <i class="fa-solid fa-envelope"></i>
+</a>
+<span id="copy-msg" style="font-size:12px; color:green; display:none;">Email copied!</span>
+
+<script>
+  function copyEmail() {
+    const email = "aathisherbaloil@gmail.com"; // your email
+    navigator.clipboard.writeText(email).then(() => {
+      // Show copied message
+      document.getElementById("copy-msg").style.display = "inline";
+      setTimeout(() => {
+        document.getElementById("copy-msg").style.display = "none";
+      }, 2000); // hides after 2 sec
+    });
+  }
+</script>
+
+        <a href="#" class="text-dark pe-2"><i class="fab fa-telegram"></i></a>
+      </div>
+      <div class="col" data-aos="fade-right" data-aos-delay="600">
+        <h5>Legal</h5>
+        <ul class="list-unstyled">
+          <li><a href="Aathis_Herbal_Terms_and_Conditions.pdf" class="text-decoration-none text-dark">Terms & Conditions</a></li>
+          <li><a href="Aathis_Herbal_Terms_and_Conditions.pdf" class="text-decoration-none text-dark">Customer Care</a></li>
+          <li><a href="#" class="text-decoration-none text-dark">Help & Support</a></li>
+        </ul>
+      </div>
+      <div class="col" data-aos="fade-right" data-aos-delay="800">
+        <h5>Location</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-decoration-none text-dark">Pudukkottai</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- AOS Script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 1200,  // Animation speed (ms)
+    once: true,      // Animate only once
+    offset: 100      // Trigger when 100px in viewport
+  });
+</script>
+
+</body>
+</html>
